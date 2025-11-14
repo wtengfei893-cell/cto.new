@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贪吃蛇游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>贪吃蛇游戏</h1>
+            <div class="info">
+                <div class="score-board">
+                    <span>分数: <span id="score">0</span></span>
+                    <span>最高分: <span id="highScore">0</span></span>
+                </div>
+                <div class="level-board">
+                    <span>级别: <span id="level">1</span></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-wrapper">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            
+            <div class="controls">
+                <div class="instructions">
+                    <p><strong>操作方式:</strong></p>
+                    <p>👆 ← → 👇 或 W A S D</p>
+                    <p>空格: 暂停/继续</p>
+                </div>
+                
+                <button id="startBtn" class="btn">开始游戏</button>
+                <button id="pauseBtn" class="btn" disabled>暂停</button>
+                <button id="resetBtn" class="btn">重新开始</button>
+            </div>
+        </div>
+
+        <div class="status">
+            <p id="statusText"></p>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

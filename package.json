@@ -1,0 +1,24 @@
+{
+  "name": "snake-game",
+  "version": "1.0.0",
+  "description": "一个现代化的 Web 贪吃蛇游戏，使用 HTML5 Canvas、CSS3 和 JavaScript 实现",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "serve": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "snake",
+    "game",
+    "贪吃蛇",
+    "canvas",
+    "javascript",
+    "web-game"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wtengfei893-cell/cto.new.git"
+  }
+}
